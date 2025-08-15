@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">OnlineShop</string>
+    <string name="user_Profile">User Profile</string>
+    <string name="user_name">"User Name: "</string>
+    <string name="example_user_name">example: hamed mahmoodi</string>
+    <string name="phone_number">"Phone Number: "</string>
+    <string name="example_phone_number">example: 09161234567</string>
+    <string name="email">"Email: "</string>
+    <string name="example_email">example: hamed@gmail.com</string>
+    <string name="date_birth">"Date Birth: "</string>
+    <string name="example_date_birth">example: 2025/07/05</string>
+    <string name="gender">"Gender: "</string>
+    <string name="women">women</string>
+    <string name="men">men</string>
+    <string name="save_change">Save Change</string>
+    <string name="success_massage">changes saved successfully</string>
+</resources>

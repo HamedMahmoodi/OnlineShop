@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OnlineShop</string>
+    <string name="user_Profile">پروفایل کاربری</string>
+    <string name="user_name">"نام و نام خانوادگی: "</string>
+    <string name="example_user_name">مثال: حامد محمودی</string>
+    <string name="phone_number">"شماره همراه: "</string>
+    <string name="example_phone_number">مثال: 09161234567</string>
+    <string name="email">"ایمیل: "</string>
+    <string name="example_email">مثال: example@gmail.com</string>
+    <string name="date_birth">"تاریخ تولد: "</string>
+    <string name="example_date_birth">مثال: 1404/05/02</string>
+    <string name="gender">"جنسیت: "</string>
+    <string name="women">زن</string>
+    <string name="men">مرد</string>
+    <string name="save_change">ثبت تغییرات</string>
+    <string name="success_massage">تغییرات با موفقیت ذخیره شد</string>
+</resources>
